@@ -1,0 +1,10 @@
+title: DeskRig
+description: >-
+  Open-source guide for building a professional virtual workstation.
+theme: just-the-docs
+
+url: https://yourusername.github.io/DeskRig
+baseurl: ""
+
+aux_links:
+  GitHub Repository: https://github.com/yourusername/DeskRig
