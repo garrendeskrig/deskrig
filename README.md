@@ -1,4 +1,4 @@
-# DeskRig
+# Deskrig
 
 Welcome to the open-source blueprint for a high-performance virtual workstation.
 
@@ -8,7 +8,7 @@ Welcome to the open-source blueprint for a high-performance virtual workstation.
 
 Before the Ford Model T, cars were custom-built — inconsistent, expensive, and out of reach. Today’s remote professionals face a similar problem: DIY setups that require trial and error, technical skill, and time they don’t have.
 
-**DeskRig** changes that.
+**Deskrig** changes that.
 
 We believe every remote worker deserves a **turnkey virtual commuter experience** — a consistent, professional-grade setup that enables high-quality video, audio, and productivity with zero friction.
 
@@ -40,7 +40,7 @@ Every recommendation is based on real builds — including full rooms assembled 
 With mid-tier components (e.g., "Better" camera x2 and computer), the total comes to:
 
 ```
-$5,689 gear + $1,500 install/training = $7,189 total
+~$6,000 gear 
 ```
 
 ---

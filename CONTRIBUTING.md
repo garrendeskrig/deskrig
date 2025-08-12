@@ -45,4 +45,4 @@ Thanks for your interest in improving DeskRig! This is a living resource meant t
 
 Be kind, helpful, and constructive. We're here to help people show up better — not show off.
 
-Let’s make DeskRig a helpful place for all.
+Let’s make Deskrig a helpful place for all.
